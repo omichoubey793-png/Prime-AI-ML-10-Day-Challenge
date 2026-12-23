@@ -63,7 +63,7 @@ Prime-AI-ML-10-Day-Challenge/
 
 ## 📈 Learning Progress
 
-- [ ] Day 01 — Python Fundamentals
+- [X] Day 01 — Python Fundamentals
 - [ ] Day 02 — Advanced Python
 - [ ] Day 03 — NumPy & Pandas
 - [ ] Day 04 — Pandas & SQL
